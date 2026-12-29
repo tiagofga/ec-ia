@@ -15,12 +15,13 @@ Se você está acompanhando a disciplina durante o semestre, use esta sequência
 1. **Aulas** - revise o conteúdo apresentado em sala;
 2. **Notas visuais** - reorganize os conceitos com mapas mentais, fluxos e tabelas;
 3. **Estudos guiados** - responda às perguntas sem consultar o material inicialmente;
-4. **Atividades** - aplique os conceitos trabalhados;
-5. **Simulados** - faça uma revisão integrada e treine a resolução sob limite de tempo;
-6. **Visualizações** - acompanhe passo a passo algoritmos e mecanismos de raciocínio;
-7. **Pseudocódigos** - revise estruturas e procedimentos específicos;
-8. **Exemplos Python** - explore implementações didáticas das aulas;
-9. **Trabalhos** - consulte enunciado, código-base e regras de entrega das avaliações práticas.
+4. **[Exercícios de fixação](exercicios/index.md)** - pratique sem pontuação;
+5. **Atividades** - aplique os conceitos trabalhados;
+6. **Simulados** - faça uma revisão integrada e treine a resolução sob limite de tempo;
+7. **Visualizações** - acompanhe passo a passo algoritmos e mecanismos de raciocínio;
+8. **Pseudocódigos** - revise estruturas e procedimentos específicos;
+9. **Exemplos Python** - explore implementações didáticas das aulas;
+10. **Trabalhos** - consulte enunciado, código-base e regras de entrega das avaliações práticas.
 
 ## Conteúdo publicado
 
@@ -63,8 +64,8 @@ As Aulas 04, 05 e 06 possuem dois PDFs. Consulte o [catálogo completo](aulas/in
 
 ### Conteúdos complementares - Extras 01 e 02
 
-- **Extra 01 - Aprendizagem não supervisionada:** [PDF](downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Integrado.pdf) · [Prática](downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Pratica.pdf) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-01-nao-supervisionado) · [Nota visual](notas/extra-01-nao-supervisionado/README.md) · [Estudo guiado](estudos-guiados/extra-01-nao-supervisionado/README.md) · [Pseudocódigos](pseudocodigos/extra-01-nao-supervisionado/README.md) · [Laboratório](visualizacoes/extra-01-nao-supervisionado/README.md)
-- **Extra 02 - Aprendizagem por reforço:** [PDF](downloads/aulas/EC_IA_Extra_02_Reforco_Teorico.pdf) · [Prática](downloads/aulas/EC_IA_Extra_02_Reforco_Pratica.pdf) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-02-reforco) · [Nota visual](notas/extra-02-reforco/README.md) · [Estudo guiado](estudos-guiados/extra-02-reforco/README.md) · [Pseudocódigos](pseudocodigos/extra-02-reforco/README.md) · [Laboratório](visualizacoes/extra-02-reforco/README.md)
+- **Extra 01 - Aprendizagem não supervisionada:** [PDF](downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Integrado.pdf) · [Prática](downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Pratica.pdf) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-01-nao-supervisionado) · [Nota visual](notas/extra-01-nao-supervisionado/README.md) · [Estudo guiado](estudos-guiados/extra-01-nao-supervisionado/README.md) · [Pseudocódigos](pseudocodigos/extra-01-nao-supervisionado/README.md) · [Laboratório](visualizacoes/extra-01-nao-supervisionado/README.md) · [Exercícios](exercicios/extra-01-nao-supervisionado/README.md)
+- **Extra 02 - Aprendizagem por reforço:** [PDF](downloads/aulas/EC_IA_Extra_02_Reforco_Teorico.pdf) · [Prática](downloads/aulas/EC_IA_Extra_02_Reforco_Pratica.pdf) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-02-reforco) · [Nota visual](notas/extra-02-reforco/README.md) · [Estudo guiado](estudos-guiados/extra-02-reforco/README.md) · [Pseudocódigos](pseudocodigos/extra-02-reforco/README.md) · [Laboratório](visualizacoes/extra-02-reforco/README.md) · [Exercícios](exercicios/extra-02-reforco/README.md)
 
 [Todos os PDFs](aulas/index.md) · [Exemplos Python](https://github.com/tiagofga/EC-IA/tree/main/exemplos) · [Visualizações interativas](visualizacoes/index.md)
 
