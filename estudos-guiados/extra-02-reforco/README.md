@@ -42,3 +42,5 @@ Rastreamento de Q, tabela de experimentos, curva de aprendizagem e discussão de
 [Nota visual](../../notas/extra-02-reforco/README.md) · [Exemplos Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-02-reforco)
 
 [Laboratório interativo](../../visualizacoes/extra-02-reforco/README.md)
+
+[Exercícios de fixação](../../exercicios/extra-02-reforco/README.md)
