@@ -184,6 +184,13 @@ for unit in extra-01-nao-supervisionado extra-02-reforco; do
   cp -R "notas/$unit" "docs/notas/$unit"
 done
 
+# Estudos guiados e pseudocódigos dos extras.
+for unit in extra-01-nao-supervisionado extra-02-reforco; do
+  rm -rf "docs/estudos-guiados/$unit" "docs/pseudocodigos/$unit"
+  cp -R "estudos-guiados/$unit" "docs/estudos-guiados/$unit"
+  cp -R "pseudoalgoritmos/$unit" "docs/pseudocodigos/$unit"
+done
+
 mkdocs build --strict
 
 mkdir -p site/visualizacoes
