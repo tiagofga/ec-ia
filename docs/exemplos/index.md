@@ -24,6 +24,8 @@ A criação de ambiente virtual fica a critério do estudante. NSA e CLONALG da 
 | 13 | Inteligência de Enxames | [ACO e BPSO - código-base com TODOs](https://github.com/tiagofga/EC-IA/tree/main/exemplos/13-inteligencia-enxames) |
 | 14 | Sistemas Imunológicos Artificiais | [CLONALG e NSA - código executável e testes](https://github.com/tiagofga/EC-IA/tree/main/exemplos/14-sistemas-imunologicos) |
 | 15 | Algoritmos Ensemble | [Comparação de modelos individuais e ensembles](https://github.com/tiagofga/EC-IA/tree/main/exemplos/15-ensemble) |
+| Extra 01 | Aprendizagem não supervisionada | [K-Means com Breast Cancer Wisconsin](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-01-nao-supervisionado) |
+| Extra 02 | Aprendizagem por reforço | [Q-Learning tabular em GridWorld](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-02-reforco) |
 
 Os scripts `arvore_decisao_csv.py` e `knn_csv.py` são **modelos didáticos adaptáveis**: os nomes `seu_dataset.csv`, `coluna1`, `coluna2`, `coluna3` e `target` são marcadores de exemplo. Substitua-os conforme os atributos e a variável-alvo da sua base antes de executar. O exemplo do Titanic necessita do arquivo `train.csv` obtido legitimamente no Kaggle. Os exemplos com Iris e Breast Cancer carregam os conjuntos de dados pelo scikit-learn.
 
