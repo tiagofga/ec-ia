@@ -116,3 +116,5 @@ Não confunda recompensa com rótulo supervisionado, não atualize Q durante ava
 [Estudo guiado](../../estudos-guiados/extra-02-reforco/README.md) · [Pseudocódigos](https://github.com/tiagofga/ec-ia/tree/main/pseudoalgoritmos/extra-02-reforco)
 
 [Laboratório interativo](../../visualizacoes/extra-02-reforco/README.md)
+
+[Exercícios de fixação](../../exercicios/extra-02-reforco/README.md)
