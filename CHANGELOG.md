@@ -6,6 +6,20 @@ O histórico de commits segue Conventional Commits.
 
 ## [Unreleased]
 
+### Added
+
+- Extras 01 e 02: materiais teóricos e práticos, notas visuais, estudos guiados e 12 pseudocódigos.
+- Implementações manuais de K-Means e Q-Learning com oito testes unitários.
+- Laboratórios interativos de K-Means e GridWorld com parâmetros, métricas e estados internos.
+- Banco piloto de 46 exercícios formativos, respostas numéricas e padrão editorial para expansão às Aulas 01 a 15.
+
+### Changed
+
+- Catálogos, navegação, README, roadmap e build integrados aos módulos complementares, sem alterar avaliações.
+- Exclusão das cópias geradas dos extras e exercícios do controle de versão.
+
+Validação final pendente na issue #58; nenhuma nova release publicada.
+
 ## [0.13.0] - 2026-11-16
 
 ### Added
