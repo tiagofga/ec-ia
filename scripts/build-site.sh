@@ -173,6 +173,11 @@ for unit in 12-algoritmos-geneticos 13-inteligencia-enxames 14-sistemas-imunolog
   cp "visualizacoes/$unit/README.md" "docs/visualizacoes/$unit/README.md"
 done
 
+copy_if_exists "aulas/extra-01-nao-supervisionado/EC_IA_Extra_01_Nao_Supervisionado_Integrado.pdf" "docs/downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Integrado.pdf"
+copy_if_exists "aulas/extra-01-nao-supervisionado/EC_IA_Extra_01_Nao_Supervisionado_Pratica.pdf" "docs/downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Pratica.pdf"
+copy_if_exists "aulas/extra-02-reforco/EC_IA_Extra_02_Reforco_Teorico.pdf" "docs/downloads/aulas/EC_IA_Extra_02_Reforco_Teorico.pdf"
+copy_if_exists "aulas/extra-02-reforco/EC_IA_Extra_02_Reforco_Pratica.pdf" "docs/downloads/aulas/EC_IA_Extra_02_Reforco_Pratica.pdf"
+
 mkdocs build --strict
 
 mkdir -p site/visualizacoes
