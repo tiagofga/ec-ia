@@ -63,8 +63,8 @@ As Aulas 04, 05 e 06 possuem dois PDFs. Consulte o [catálogo completo](aulas/in
 
 ### Conteúdos complementares - Extras 01 e 02
 
-- **Extra 01 - Aprendizagem não supervisionada:** [PDF](downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Integrado.pdf) · [Prática](downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Pratica.pdf) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-01-nao-supervisionado)
-- **Extra 02 - Aprendizagem por reforço:** [PDF](downloads/aulas/EC_IA_Extra_02_Reforco_Teorico.pdf) · [Prática](downloads/aulas/EC_IA_Extra_02_Reforco_Pratica.pdf) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-02-reforco)
+- **Extra 01 - Aprendizagem não supervisionada:** [PDF](downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Integrado.pdf) · [Prática](downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Pratica.pdf) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-01-nao-supervisionado) · [Nota visual](notas/extra-01-nao-supervisionado/README.md)
+- **Extra 02 - Aprendizagem por reforço:** [PDF](downloads/aulas/EC_IA_Extra_02_Reforco_Teorico.pdf) · [Prática](downloads/aulas/EC_IA_Extra_02_Reforco_Pratica.pdf) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-02-reforco) · [Nota visual](notas/extra-02-reforco/README.md)
 
 [Todos os PDFs](aulas/index.md) · [Exemplos Python](https://github.com/tiagofga/EC-IA/tree/main/exemplos) · [Visualizações interativas](visualizacoes/index.md)
 
