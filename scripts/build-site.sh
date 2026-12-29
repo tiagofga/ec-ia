@@ -191,6 +191,13 @@ for unit in extra-01-nao-supervisionado extra-02-reforco; do
   cp -R "pseudoalgoritmos/$unit" "docs/pseudocodigos/$unit"
 done
 
+# Laboratórios complementares.
+for unit in extra-01-nao-supervisionado extra-02-reforco; do
+  rm -rf "docs/visualizacoes/$unit"
+  mkdir -p "docs/visualizacoes/$unit"
+  cp "visualizacoes/$unit/README.md" "docs/visualizacoes/$unit/README.md"
+done
+
 mkdocs build --strict
 
 mkdir -p site/visualizacoes
@@ -209,6 +216,11 @@ for unit in 08-aprendizagem-exemplos 09-knn 10-svm 11-atividade-comparacao; do
 done
 
 for unit in 12-algoritmos-geneticos 13-inteligencia-enxames 14-sistemas-imunologicos 15-ensemble; do
+  mkdir -p "site/visualizacoes/$unit"
+  cp "visualizacoes/$unit/index.html" "site/visualizacoes/$unit/index.html"
+done
+
+for unit in extra-01-nao-supervisionado extra-02-reforco; do
   mkdir -p "site/visualizacoes/$unit"
   cp "visualizacoes/$unit/index.html" "site/visualizacoes/$unit/index.html"
 done
