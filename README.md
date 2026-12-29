@@ -1,6 +1,6 @@
 # EC-IA - Inteligência Artificial
 
-Material público da disciplina de **Inteligência Artificial** do Curso de Engenharia de Computação do **CEFET-MG, campus Divinópolis**.
+Material público da disciplina de **Inteligência Artificial** do Curso de Engenharia de Computação da **UFCIMG (antigo CEFET-MG), campus Divinópolis**.
 
 **Professor:** Tiago Alves de Oliveira
 
