@@ -42,6 +42,11 @@ Selecione a nota correspondente à aula. Os links dão acesso direto aos mapas c
 
 - **Aula 15 - Algoritmos Ensemble:** [Abrir nota](./15-ensemble/README.md) - Diversidade, Voting, Bagging, Random Forest, Boosting, Stacking e avaliação.
 
+### Conteúdos complementares
+
+- **Extra 01 - Aprendizagem não supervisionada:** [Abrir nota](./extra-01-nao-supervisionado/README.md) - Agrupamento, escala, K-Means e avaliação.
+- **Extra 02 - Aprendizagem por reforço:** [Abrir nota](./extra-02-reforco/README.md) - MDP, Bellman, Q-Learning e GridWorld.
+
 ## Como usar
 
 1. Faça uma leitura rápida do mapa mental no início da nota.

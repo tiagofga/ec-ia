@@ -34,3 +34,11 @@ __pycache__/
 /docs/pseudocodigos/[0-9][0-9]-*/
 /docs/visualizacoes/[0-9][0-9]-*/
 /docs/simulados/
+
+# Cópias geradas dos módulos complementares e exercícios
+/docs/notas/extra-*/
+/docs/estudos-guiados/extra-*/
+/docs/pseudocodigos/extra-*/
+/docs/visualizacoes/extra-*/
+/docs/exercicios/extra-*/
+/docs/exercicios/[0-9][0-9]-*/

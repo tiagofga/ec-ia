@@ -2,6 +2,8 @@
 
 Esta seção reúne as atividades públicas destinadas aos estudantes.
 
+Para prática formativa sem pontuação, consulte os [exercícios de fixação](../exercicios/index.md).
+
 ## Listas disponíveis
 
 <div class="ecia-lab-grid">

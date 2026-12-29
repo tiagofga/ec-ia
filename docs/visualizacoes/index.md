@@ -133,6 +133,21 @@ Os laboratórios permitem explorar conceitos por meio de controles e representa�
 </article>
 </div>
 
+## Conteúdos complementares
+
+<div class="ecia-lab-grid">
+<article class="ecia-lab-card">
+<h3>K-Means</h3>
+<p>Explore centroides, escala, inicialização, inércia e silhouette.</p>
+<a class="ecia-lab-link" href="extra-01-nao-supervisionado/">Abrir laboratório</a>
+</article>
+<article class="ecia-lab-card">
+<h3>Q-Learning</h3>
+<p>Acompanhe transições, tabela Q, retornos e avaliação no GridWorld.</p>
+<a class="ecia-lab-link" href="extra-02-reforco/">Abrir laboratório</a>
+</article>
+</div>
+
 ## Como usar
 
 1. Leia a pergunta ou o cenário apresentado.

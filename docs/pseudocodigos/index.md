@@ -30,6 +30,11 @@ Esta seção reúne algoritmos conceituais organizados por aula, com arquivos pr
 
 - **Aula 15 - Algoritmos Ensemble:** [Voting, Bagging, Random Forest, AdaBoost, Gradient Boosting, Stacking e avaliação experimental](15-ensemble/README.md).
 
+## Conteúdos complementares
+
+- [Extra 01 - Aprendizagem não supervisionada](extra-01-nao-supervisionado/README.md)
+- [Extra 02 - Aprendizagem por reforço](extra-02-reforco/README.md)
+
 ## Como estudar
 
 Para cada algoritmo, identifique entradas, saída, informações mantidas, regra de seleção ou atualização, critério de parada e limitações. Relacione os passos aos [slides](../aulas/index.md), [estudos guiados](../estudos-guiados/index.md) e [laboratórios](../visualizacoes/index.md). Os TODOs dos códigos Python das práticas continuam destinados aos estudantes.

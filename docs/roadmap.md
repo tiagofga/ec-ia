@@ -38,20 +38,20 @@ Os recursos das Aulas 14 e 15 e os três simulados da Prova 2 foram integrados �
 | Tag e release | Publicadas | v0.13.0, em 16/11/2026 |
 | Manutenção pedagógica | Contínua | Revisão dos materiais, inspeção dos laboratórios e ajustes conforme necessidades didáticas |
 
-## Conteúdos extras planejados
+## Conteúdos extras em integração
 
 Os tópicos abaixo complementam a formação, após o conteúdo regular das Aulas 00 a 15. São opcionais e independentes da Prova 2 e do Trabalho 02; a oferta depende do tempo disponível no semestre.
 
 | Ordem | Conteúdo | Situação | Escopo |
 |---:|---|---|---|
-| 1 | Aprendizagem não supervisionada - K-means | Planejado | Agrupamento, centroides, distância, escolha de k, inicialização e limitações; teoria e implementação em Python |
-| 2 | Introdução à aprendizagem por reforço | Planejado | Agente, ambiente, estados, ações, recompensas, política, exploração e aproveitamento; abordagem conceitual e implementação tabular proposta |
+| 1 | Aprendizagem não supervisionada - K-means | Implementado na branch; validação pendente | Agrupamento, centroides, distância, escolha de k, inicialização e limitações; teoria e implementação em Python |
+| 2 | Introdução à aprendizagem por reforço | Implementado na branch; validação pendente | Agente, ambiente, estados, ações, recompensas, política, exploração e aproveitamento; abordagem conceitual e implementação tabular proposta |
 
 O primeiro extra conecta a aprendizagem supervisionada ao agrupamento de dados sem rótulos, com um exemplo prático de K-means. O segundo retoma os conceitos de agentes e tomada de decisão para apresentar a aprendizagem a partir de interações e recompensas. Prevê-se aprofundamento introdutório com implementação tabular, sem métodos profundos nesta etapa.
 
 ## Modernização acadêmica e técnica - horizonte v1.0.0
 
-Referências: [AEDS](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C) para identidade e profundidade editorial e [PROG](https://github.com/tiagofga/computer-programming) para infraestrutura e governança. Preservar o histórico, URLs, materiais e avaliações existentes. Todas as etapas abaixo estão planejadas.
+Referências: [AEDS](https://github.com/tiagofga/Estruturas-de-Dados-e-Algoritmos-em-C) para identidade e profundidade editorial e [PROG](https://github.com/tiagofga/computer-programming) para infraestrutura e governança. Preservar o histórico, URLs, materiais e avaliações existentes. As etapas abaixo representam o horizonte de modernização; os extras possuem implementação inicial na branch da issue #58.
 
 | Etapa | Entrega | Critério de conclusão |
 |---|---|---|
@@ -124,7 +124,7 @@ flowchart TD
   class K,L pending;
 ```
 
-Verde indica etapas concluídas; amarelo indica conteúdos extras planejados. Os simulados seguem uma trilha independente, sem alterar o escopo definido para a Prova 2.
+Verde indica etapas concluídas; amarelo indica conteúdos extras ainda não publicados. Os simulados seguem uma trilha independente, sem alterar o escopo definido para a Prova 2.
 
 ## Diretrizes de publicação
 
@@ -136,3 +136,7 @@ Verde indica etapas concluídas; amarelo indica conteúdos extras planejados. Os
 - Não atribuir datas nem status de publicação antes da efetiva disponibilização.
 
 Este roadmap informa a evolução planejada do repositório e não substitui o cronograma oficial da disciplina.
+
+## Expansão dos exercícios de fixação
+
+Após a validação e integração da issue #58, abrir uma issue e PR próprios para as Aulas 01 a 15. Aplicar o padrão editorial do banco piloto, adaptar a quantidade ao tema e preservar listas, simulados e avaliações. Dendrogramas e visualização de densidade permanecem ampliações futuras do Extra 01.

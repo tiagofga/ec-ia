@@ -29,6 +29,10 @@ Os materiais públicos estão organizados em sequência didática. Selecione o P
 | 14 | Sistemas Imunológicos Artificiais - Prática | <span data-download="../downloads/aulas/EC_IA_014_Imunes_Pratica.pdf">Verificando PDF...</span> |
 | 15 | Algoritmos Ensemble - Teoria | <span data-download="../downloads/aulas/EC_IA_015_Ensemble_Teoria.pdf">Verificando PDF...</span> |
 | 15 | Algoritmos Ensemble - Prática | <span data-download="../downloads/aulas/EC_IA_015_Ensemble_Pratica.pdf">Verificando PDF...</span> |
+| Extra 01 | Aprendizagem não supervisionada - Material | <span data-download="../downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Integrado.pdf">Verificando PDF...</span> |
+| Extra 01 | Aprendizagem não supervisionada - Prática | <span data-download="../downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Pratica.pdf">Verificando PDF...</span> |
+| Extra 02 | Aprendizagem por reforço - Material | <span data-download="../downloads/aulas/EC_IA_Extra_02_Reforco_Teorico.pdf">Verificando PDF...</span> |
+| Extra 02 | Aprendizagem por reforço - Prática | <span data-download="../downloads/aulas/EC_IA_Extra_02_Reforco_Pratica.pdf">Verificando PDF...</span> |
 
 As Aulas 04, 05, 06 e 12 a 15 possuem dois PDFs cada. Nas Aulas 12 a 15, os arquivos correspondem a teoria e prática.
 

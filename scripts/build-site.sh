@@ -173,6 +173,38 @@ for unit in 12-algoritmos-geneticos 13-inteligencia-enxames 14-sistemas-imunolog
   cp "visualizacoes/$unit/README.md" "docs/visualizacoes/$unit/README.md"
 done
 
+copy_if_exists "aulas/extra-01-nao-supervisionado/EC_IA_Extra_01_Nao_Supervisionado_Integrado.pdf" "docs/downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Integrado.pdf"
+copy_if_exists "aulas/extra-01-nao-supervisionado/EC_IA_Extra_01_Nao_Supervisionado_Pratica.pdf" "docs/downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Pratica.pdf"
+copy_if_exists "aulas/extra-02-reforco/EC_IA_Extra_02_Reforco_Teorico.pdf" "docs/downloads/aulas/EC_IA_Extra_02_Reforco_Teorico.pdf"
+copy_if_exists "aulas/extra-02-reforco/EC_IA_Extra_02_Reforco_Pratica.pdf" "docs/downloads/aulas/EC_IA_Extra_02_Reforco_Pratica.pdf"
+
+# Notas dos módulos complementares.
+for unit in extra-01-nao-supervisionado extra-02-reforco; do
+  rm -rf "docs/notas/$unit"
+  cp -R "notas/$unit" "docs/notas/$unit"
+done
+
+# Estudos guiados e pseudocódigos dos extras.
+for unit in extra-01-nao-supervisionado extra-02-reforco; do
+  rm -rf "docs/estudos-guiados/$unit" "docs/pseudocodigos/$unit"
+  cp -R "estudos-guiados/$unit" "docs/estudos-guiados/$unit"
+  cp -R "pseudoalgoritmos/$unit" "docs/pseudocodigos/$unit"
+done
+
+# Laboratórios complementares.
+for unit in extra-01-nao-supervisionado extra-02-reforco; do
+  rm -rf "docs/visualizacoes/$unit"
+  mkdir -p "docs/visualizacoes/$unit"
+  cp "visualizacoes/$unit/README.md" "docs/visualizacoes/$unit/README.md"
+done
+
+# Exercícios formativos: preservar o índice do portal.
+mkdir -p docs/exercicios
+for unit in extra-01-nao-supervisionado extra-02-reforco; do
+  rm -rf "docs/exercicios/$unit"
+  cp -R "exercicios/$unit" "docs/exercicios/$unit"
+done
+
 mkdocs build --strict
 
 mkdir -p site/visualizacoes
@@ -191,6 +223,11 @@ for unit in 08-aprendizagem-exemplos 09-knn 10-svm 11-atividade-comparacao; do
 done
 
 for unit in 12-algoritmos-geneticos 13-inteligencia-enxames 14-sistemas-imunologicos 15-ensemble; do
+  mkdir -p "site/visualizacoes/$unit"
+  cp "visualizacoes/$unit/index.html" "site/visualizacoes/$unit/index.html"
+done
+
+for unit in extra-01-nao-supervisionado extra-02-reforco; do
   mkdir -p "site/visualizacoes/$unit"
   cp "visualizacoes/$unit/index.html" "site/visualizacoes/$unit/index.html"
 done

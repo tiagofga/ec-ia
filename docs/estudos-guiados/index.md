@@ -18,4 +18,9 @@ Os estudos guiados organizam a revisão das aulas da disciplina em uma sequênci
 - [Aula 14 - Sistemas Imunológicos Artificiais](14-sistemas-imunologicos/README.md)
 - [Aula 15 - Algoritmos Ensemble](15-ensemble/README.md)
 
+## Conteúdos complementares
+
+- [Extra 01 - Aprendizagem não supervisionada](extra-01-nao-supervisionado/README.md)
+- [Extra 02 - Aprendizagem por reforço](extra-02-reforco/README.md)
+
 A recomendação é usar cada estudo guiado depois dos slides e de uma primeira leitura da nota visual correspondente. Os simulados permanecem como uma camada separada de revisão integrada.
