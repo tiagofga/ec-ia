@@ -198,6 +198,13 @@ for unit in extra-01-nao-supervisionado extra-02-reforco; do
   cp "visualizacoes/$unit/README.md" "docs/visualizacoes/$unit/README.md"
 done
 
+# Exercícios formativos: preservar o índice do portal.
+mkdir -p docs/exercicios
+for unit in extra-01-nao-supervisionado extra-02-reforco; do
+  rm -rf "docs/exercicios/$unit"
+  cp -R "exercicios/$unit" "docs/exercicios/$unit"
+done
+
 mkdocs build --strict
 
 mkdir -p site/visualizacoes
