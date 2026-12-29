@@ -178,6 +178,12 @@ copy_if_exists "aulas/extra-01-nao-supervisionado/EC_IA_Extra_01_Nao_Supervision
 copy_if_exists "aulas/extra-02-reforco/EC_IA_Extra_02_Reforco_Teorico.pdf" "docs/downloads/aulas/EC_IA_Extra_02_Reforco_Teorico.pdf"
 copy_if_exists "aulas/extra-02-reforco/EC_IA_Extra_02_Reforco_Pratica.pdf" "docs/downloads/aulas/EC_IA_Extra_02_Reforco_Pratica.pdf"
 
+# Notas dos módulos complementares.
+for unit in extra-01-nao-supervisionado extra-02-reforco; do
+  rm -rf "docs/notas/$unit"
+  cp -R "notas/$unit" "docs/notas/$unit"
+done
+
 mkdocs build --strict
 
 mkdir -p site/visualizacoes
