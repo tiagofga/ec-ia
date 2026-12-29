@@ -40,6 +40,10 @@ O conteúdo é organizado progressivamente, dos fundamentos de IA aos métodos d
 | 13 | Inteligência de Enxames | [Acessar](aulas/13-inteligencia-enxames/) |
 | 14 | Sistemas Imunológicos Artificiais | [Acessar](aulas/14-sistemas-imunologicos/) |
 | 15 | Algoritmos Ensemble | [Acessar](aulas/15-ensemble/) |
+| Extra 01 | Aprendizagem não supervisionada | [Acessar](aulas/extra-01-nao-supervisionado/) |
+| Extra 02 | Aprendizagem por reforço | [Acessar](aulas/extra-02-reforco/) |
+
+Os extras são complementares e incluem PDFs e exemplos Python.
 
 As Aulas 04, 05, 06 e 12 a 15 possuem dois PDFs. Nas Aulas 12 a 15, os arquivos correspondem a teoria e prática.
 
