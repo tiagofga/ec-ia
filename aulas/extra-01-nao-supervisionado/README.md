@@ -6,8 +6,10 @@ Material complementar da disciplina de Inteligência Artificial.
 - [Prática em PDF](./EC_IA_Extra_01_Nao_Supervisionado_Pratica.pdf)
 - [Código Python e instruções](../../exemplos/extra-01-nao-supervisionado/README.md)
 
+- [Nota visual](../../notas/extra-01-nao-supervisionado/README.md)
+
 ## Percurso
 
 K-Means com Breast Cancer Wisconsin. Leia os slides, execute a prática e compare os resultados com os conceitos apresentados.
 
-Notas visuais, estudos guiados, pseudocódigos e laboratórios interativos estão previstos na issue #58. Este módulo não altera as avaliações regulares.
+Estudos guiados, pseudocódigos e laboratórios interativos estão previstos na issue #58. Este módulo não altera as avaliações regulares.
