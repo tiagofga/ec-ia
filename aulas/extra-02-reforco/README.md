@@ -18,3 +18,5 @@ Material complementar da disciplina de Inteligência Artificial.
 Q-Learning tabular em GridWorld. Leia os slides, execute a prática e compare os resultados com os conceitos apresentados.
 
 Este módulo não altera as avaliações regulares.
+
+[Exercícios de fixação](../../exercicios/extra-02-reforco/README.md)
