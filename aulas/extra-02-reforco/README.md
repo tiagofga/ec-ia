@@ -11,8 +11,10 @@ Material complementar da disciplina de Inteligência Artificial.
 - [Estudo guiado](../../estudos-guiados/extra-02-reforco/README.md)
 - [Pseudocódigos](../../pseudoalgoritmos/extra-02-reforco/README.md)
 
+- [Laboratório interativo](../../visualizacoes/extra-02-reforco/README.md)
+
 ## Percurso
 
 Q-Learning tabular em GridWorld. Leia os slides, execute a prática e compare os resultados com os conceitos apresentados.
 
-Laboratórios interativos estão previstos na issue #58. Este módulo não altera as avaliações regulares.
+Este módulo não altera as avaliações regulares.
