@@ -4,8 +4,8 @@ Material público da disciplina de **Inteligência Artificial** do Curso de Enge
 
 **Professor:** Tiago Alves de Oliveira
 
-- [Site da disciplina](https://tiagofga.github.io/EC-IA/)
-- [Roadmap de desenvolvimento](https://tiagofga.github.io/EC-IA/roadmap/)
+- [Site da disciplina](https://ia.tiagofga.com.br/)
+- [Roadmap de desenvolvimento](https://ia.tiagofga.com.br/roadmap/)
 - [Histórico de versões](CHANGELOG.md)
 - [Estado do repositório](STATUS.md)
 
@@ -17,7 +17,7 @@ O conteúdo é organizado progressivamente, dos fundamentos de IA aos métodos d
 2. Revise os conceitos com a nota visual da aula.
 3. Responda ao estudo guiado antes de consultar novamente os slides.
 4. Explore pseudocódigos, visualizações e exemplos Python disponíveis.
-5. Resolva as atividades e os simulados.
+5. Resolva os exercícios de fixação, as atividades e os simulados.
 6. Consulte os enunciados oficiais dos trabalhos e seus critérios de entrega.
 
 ## Aulas
@@ -43,7 +43,7 @@ O conteúdo é organizado progressivamente, dos fundamentos de IA aos métodos d
 | Extra 01 | Aprendizagem não supervisionada | [Acessar](aulas/extra-01-nao-supervisionado/) |
 | Extra 02 | Aprendizagem por reforço | [Acessar](aulas/extra-02-reforco/) |
 
-Os extras são complementares e incluem PDFs e exemplos Python.
+Os extras são complementares e incluem PDFs, notas visuais, estudos guiados, pseudocódigos, exemplos Python, laboratórios e exercícios formativos.
 
 As Aulas 04, 05, 06 e 12 a 15 possuem dois PDFs. Nas Aulas 12 a 15, os arquivos correspondem a teoria e prática.
 
@@ -62,12 +62,12 @@ As Aulas 04, 05, 06 e 12 a 15 possuem dois PDFs. Nas Aulas 12 a 15, os arquivos 
 
 | Recurso | Disponibilidade | Finalidade |
 |---|---|---|
-| [Notas visuais](https://tiagofga.github.io/EC-IA/notas/) | Aulas 01 a 15 e Extras 01 e 02 | Mapas conceituais, exemplos, fórmulas contextualizadas, sínteses e checklists |
-| [Estudos guiados](https://tiagofga.github.io/EC-IA/estudos-guiados/) | Aulas 01 a 15 | Perguntas, revisão ativa e autoavaliação |
-| [Visualizações](https://tiagofga.github.io/EC-IA/visualizacoes/) | Conforme o catálogo | Acompanhamento de algoritmos e mecanismos de raciocínio |
-| [Pseudocódigos](https://tiagofga.github.io/EC-IA/pseudocodigos/) | Conforme o catálogo | Estruturas e procedimentos conceituais |
+| [Notas visuais](https://ia.tiagofga.com.br/notas/) | Aulas 01 a 15 e Extras 01 e 02 | Mapas conceituais, exemplos, fórmulas contextualizadas, sínteses e checklists |
+| [Estudos guiados](https://ia.tiagofga.com.br/estudos-guiados/) | Aulas 01 a 15 | Perguntas, revisão ativa e autoavaliação |
+| [Visualizações](https://ia.tiagofga.com.br/visualizacoes/) | Conforme o catálogo | Acompanhamento de algoritmos e mecanismos de raciocínio |
+| [Pseudocódigos](https://ia.tiagofga.com.br/pseudocodigos/) | Conforme o catálogo | Estruturas e procedimentos conceituais |
 | [Exemplos Python](exemplos/README.md) | Aulas 08 a 15 | Implementação e experimentação |
-| [Atividades](https://tiagofga.github.io/EC-IA/atividades/) | Listas 01 a 05 | Exercícios para consolidação |
+| [Atividades](https://ia.tiagofga.com.br/atividades/) | Listas 01 a 05 | Exercícios para consolidação |
 
 As notas das Aulas 08 a 15 apresentam diagramas específicos dos mecanismos estudados, exemplos interpretáveis, erros frequentes e conexões entre teoria e prática. As Aulas 14 e 15 incluem estudos guiados, pseudocódigos, exemplos Python e laboratórios interativos.
 
@@ -80,7 +80,7 @@ Os visualizadores de busca da Aula 04 reproduzem traces pré-calculados; os labo
 - **Prova 1:** três simulados públicos referentes às Aulas 01 a 04.
 - **Prova 2:** três simulados referentes às Aulas 05 a 12, com questões conceituais e numéricas.
 
-Consulte o [catálogo de simulados](https://tiagofga.github.io/EC-IA/simulados/). Gabaritos e soluções de referência não são publicados.
+Consulte o [catálogo de simulados](https://ia.tiagofga.com.br/simulados/). Gabaritos e soluções de referência não são publicados.
 
 ### Trabalhos práticos
 
