@@ -8,8 +8,11 @@ Material complementar da disciplina de Inteligência Artificial.
 
 - [Nota visual](../../notas/extra-01-nao-supervisionado/README.md)
 
+- [Estudo guiado](../../estudos-guiados/extra-01-nao-supervisionado/README.md)
+- [Pseudocódigos](../../pseudoalgoritmos/extra-01-nao-supervisionado/README.md)
+
 ## Percurso
 
 K-Means com Breast Cancer Wisconsin. Leia os slides, execute a prática e compare os resultados com os conceitos apresentados.
 
-Estudos guiados, pseudocódigos e laboratórios interativos estão previstos na issue #58. Este módulo não altera as avaliações regulares.
+Laboratórios interativos estão previstos na issue #58. Este módulo não altera as avaliações regulares.
