@@ -108,3 +108,5 @@ Não interprete k como número de classes reais, não escolha grupos apenas pela
 - [Scikit-learn: clustering](https://scikit-learn.org/stable/modules/clustering.html)
 
 [Slides](https://github.com/tiagofga/ec-ia/tree/main/aulas/extra-01-nao-supervisionado) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-01-nao-supervisionado)
+
+[Estudo guiado](../../estudos-guiados/extra-01-nao-supervisionado/README.md) · [Pseudocódigos](https://github.com/tiagofga/ec-ia/tree/main/pseudoalgoritmos/extra-01-nao-supervisionado)
