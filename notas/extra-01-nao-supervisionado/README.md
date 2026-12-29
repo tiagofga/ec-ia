@@ -112,3 +112,5 @@ Não interprete k como número de classes reais, não escolha grupos apenas pela
 [Estudo guiado](../../estudos-guiados/extra-01-nao-supervisionado/README.md) · [Pseudocódigos](https://github.com/tiagofga/ec-ia/tree/main/pseudoalgoritmos/extra-01-nao-supervisionado)
 
 [Laboratório interativo](../../visualizacoes/extra-01-nao-supervisionado/README.md)
+
+[Exercícios de fixação](../../exercicios/extra-01-nao-supervisionado/README.md)
