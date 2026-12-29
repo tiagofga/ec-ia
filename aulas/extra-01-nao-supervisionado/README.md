@@ -18,3 +18,5 @@ Material complementar da disciplina de Inteligência Artificial.
 K-Means com Breast Cancer Wisconsin. Leia os slides, execute a prática e compare os resultados com os conceitos apresentados.
 
 Este módulo não altera as avaliações regulares.
+
+[Exercícios de fixação](../../exercicios/extra-01-nao-supervisionado/README.md)
