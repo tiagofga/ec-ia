@@ -6,7 +6,7 @@ Esta página organiza os materiais de estudo e avaliação da disciplina. Use o 
 
 > **Repositório público do projeto:** [github.com/tiagofga/EC-IA](https://github.com/tiagofga/EC-IA)
 
-**[Roadmap do EC-IA](roadmap.md):** acompanhe as Aulas 14 e 15, suas práticas, os materiais complementares e os simulados da Prova 2.
+**[Roadmap do EC-IA](roadmap.md):** acompanhe a modernização acadêmica, os módulos complementares e a expansão dos exercícios de fixação.
 
 ## Por onde começar
 
@@ -25,7 +25,7 @@ Se você está acompanhando a disciplina durante o semestre, use esta sequência
 
 ## Conteúdo publicado
 
-O material público está organizado da Aula 00 à Aula 15. As Aulas 12 a 15 disponibilizam PDFs teóricos e práticos. As Aulas 14 e 15 incluem notas visuais, estudos guiados, pseudocódigos, exemplos Python e laboratórios interativos.
+O material está organizado da Aula 00 à Aula 15, com dois módulos complementares opcionais. As Aulas 12 a 15 disponibilizam PDFs teóricos e práticos. As Aulas 14 e 15 incluem notas visuais, estudos guiados, pseudocódigos, exemplos Python e laboratórios interativos.
 
 ### Fundamentos de Inteligência Artificial - Aulas 00 a 03
 
@@ -69,6 +69,10 @@ As Aulas 04, 05 e 06 possuem dois PDFs. Consulte o [catálogo completo](aulas/in
 
 [Todos os PDFs](aulas/index.md) · [Exemplos Python](https://github.com/tiagofga/EC-IA/tree/main/exemplos) · [Visualizações interativas](visualizacoes/index.md)
 
+
+## Exercícios de fixação
+
+Os Extras 01 e 02 incluem 46 exercícios formativos, com questões conceituais, cálculos, implementação e desafios. [Acessar exercícios](exercicios/index.md). A expansão às aulas regulares está prevista no roadmap.
 
 ## Notas visuais
 
