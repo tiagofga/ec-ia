@@ -1,6 +1,6 @@
 # Estado do repositório
 
-**Última atualização:** 16/11/2026.
+**Última atualização:** 29/12/2026.
 
 ## Versão consolidada
 
@@ -70,3 +70,7 @@ Modelos LaTeX explicitamente fornecidos aos estudantes podem ser publicados.
 - [CHANGELOG](CHANGELOG.md)
 - [Roadmap](docs/roadmap.md)
 - [Site da disciplina](https://tiagofga.github.io/EC-IA/)
+
+## Issue #58 - módulos complementares
+
+Branch `feat/extra-learning-modules`: materiais implementados, ainda não publicados na main. Dois módulos com notas, estudos guiados, 12 pseudocódigos, exemplos originais e manuais, oito testes unitários escritos, dois laboratórios e 46 exercícios formativos. Catálogos e navegação integrados. Validação de PDFs, execução Python, JavaScript, build estrito, links, acessibilidade e revisão por PR pendentes. A release consolidada permanece v0.13.0.
