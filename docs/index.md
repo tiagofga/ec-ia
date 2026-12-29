@@ -61,6 +61,11 @@ As Aulas 04, 05 e 06 possuem dois PDFs. Consulte o [catálogo completo](aulas/in
 
 - **Aula 15 - Algoritmos Ensemble:** [Teoria](downloads/aulas/EC_IA_015_Ensemble_Teoria.pdf) · [Prática](downloads/aulas/EC_IA_015_Ensemble_Pratica.pdf) · [Nota visual](notas/15-ensemble/README.md) · [Estudo guiado](estudos-guiados/15-ensemble/README.md) · [Pseudocódigos](pseudocodigos/15-ensemble/README.md) · [Código Python](https://github.com/tiagofga/EC-IA/tree/main/exemplos/15-ensemble) · [Laboratório](visualizacoes/15-ensemble/README.md)
 
+### Conteúdos complementares - Extras 01 e 02
+
+- **Extra 01 - Aprendizagem não supervisionada:** [PDF](downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Integrado.pdf) · [Prática](downloads/aulas/EC_IA_Extra_01_Nao_Supervisionado_Pratica.pdf) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-01-nao-supervisionado)
+- **Extra 02 - Aprendizagem por reforço:** [PDF](downloads/aulas/EC_IA_Extra_02_Reforco_Teorico.pdf) · [Prática](downloads/aulas/EC_IA_Extra_02_Reforco_Pratica.pdf) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-02-reforco)
+
 [Todos os PDFs](aulas/index.md) · [Exemplos Python](https://github.com/tiagofga/EC-IA/tree/main/exemplos) · [Visualizações interativas](visualizacoes/index.md)
 
 
