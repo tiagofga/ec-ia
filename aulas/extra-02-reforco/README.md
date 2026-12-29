@@ -6,8 +6,10 @@ Material complementar da disciplina de Inteligência Artificial.
 - [Prática em PDF](./EC_IA_Extra_02_Reforco_Pratica.pdf)
 - [Código Python e instruções](../../exemplos/extra-02-reforco/README.md)
 
+- [Nota visual](../../notas/extra-02-reforco/README.md)
+
 ## Percurso
 
 Q-Learning tabular em GridWorld. Leia os slides, execute a prática e compare os resultados com os conceitos apresentados.
 
-Notas visuais, estudos guiados, pseudocódigos e laboratórios interativos estão previstos na issue #58. Este módulo não altera as avaliações regulares.
+Estudos guiados, pseudocódigos e laboratórios interativos estão previstos na issue #58. Este módulo não altera as avaliações regulares.
