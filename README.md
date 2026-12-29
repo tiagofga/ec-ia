@@ -152,3 +152,7 @@ Para testar localmente após a compilação:
 ```bash
 python3 -m http.server 8800 --directory site
 ```
+
+## Exercícios de fixação
+
+[Catálogo de exercícios formativos](exercicios/README.md) e [padrão editorial](exercicios/PADRAO_EDITORIAL.md). O piloto contempla os Extras 01 e 02; a expansão às Aulas 01 a 15 será realizada posteriormente.
