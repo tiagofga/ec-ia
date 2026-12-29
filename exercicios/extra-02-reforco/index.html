@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://ia.tiagofga.com.br/exercicios/extra-02-reforco/" />
+      <link rel="shortcut icon" href="../../img/favicon.ico" />
+    <title>Extra 02 - Aprendizagem por reforço - EC-IA</title>
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../assets/extra.css" rel="stylesheet" />
+        <link href="../../assets/theme.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Extra 02 - Aprendizagem por refor\u00e7o";
+        var mkdocs_page_input_path = "exercicios/extra-02-reforco/README.md";
+        var mkdocs_page_url = "/exercicios/extra-02-reforco/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../.." class="icon icon-home"> EC-IA
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../..">Início</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../planos/">Plano didático</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../roadmap/">Roadmap</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../aulas/">Aulas</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../notas/">Notas visuais</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../estudos-guiados/">Estudos guiados</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../">Exercícios de fixação</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../atividades/">Atividades</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../simulados/">Simulados</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../visualizacoes/">Visualizações</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../pseudocodigos/">Pseudocódigos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../exemplos/">Exemplos Python</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../trabalhos/">Trabalhos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="" href="https://github.com/tiagofga/EC-IA">Repositório no GitHub</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../..">EC-IA</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Extra 02 - Aprendizagem por reforço</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/tiagofga/EC-IA/edit/master/docs/exercicios/extra-02-reforco/README.md">Edit on tiagofga/EC-IA</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="extra-02-aprendizagem-por-reforco">Extra 02 - Aprendizagem por reforço</h1>
+<p>Resolva sem consulta inicialmente. Justifique respostas, mostre cálculos e registre parâmetros e resultados dos experimentos. Não há pontuação associada.</p>
+<h2 id="conceituais">Conceituais</h2>
+<p><strong>C01.</strong> Diferencie estado, ação, recompensa, retorno e política em um robô móvel.</p>
+<p><strong>C02.</strong> Explique a propriedade de Markov e dê um exemplo de representação insuficiente.</p>
+<p><strong>C03.</strong> Compare aprendizagem supervisionada e por reforço quanto ao sinal de aprendizagem.</p>
+<p><strong>C04.</strong> Diferencie V(s) e Q(s,a) sob uma política fixa.</p>
+<p><strong>C05.</strong> Explique o princípio de Bellman e o papel do valor futuro.</p>
+<p><strong>C06.</strong> Compare efeitos de gamma=0 e gamma próximo de 1.</p>
+<p><strong>C07.</strong> Explique o papel de alpha e por que taxa constante não garante convergência geral.</p>
+<p><strong>C08.</strong> Diferencie exploração e exploitation; explique empates na política greedy.</p>
+<p><strong>C09.</strong> Compare Q-Learning off-policy e SARSA on-policy.</p>
+<p><strong>C10.</strong> Diferencie terminal natural, truncamento e avaliação sem atualização de Q.</p>
+<h2 id="calculos-e-rastreamento">Cálculos e rastreamento</h2>
+<p><strong>R01.</strong> Calcule retorno para recompensas -1,-1,+10 com gamma=0, 0,5 e 1.</p>
+<p><strong>R02.</strong> Um estado A permite terminar com recompensa 3 ou avançar com -1 para B, que termina com 8. Calcule V<em>(A) e V</em>(B) para gamma=0,5 e 0,9.</p>
+<p><strong>R03.</strong> Calcule atualização Q para Q=1, r=-1, máximo seguinte=4, alpha=0,5 e gamma=0,9; repita com transição terminal de recompensa 10.</p>
+<p><strong>R04.</strong> Para Q=[3,3,1,0] e epsilon=0,4, calcule probabilidades de cada ação com desempate uniforme.</p>
+<p><strong>R05.</strong> Na grade 4 × 4 da prática, trace um caminho mínimo válido e calcule retorno não descontado e descontado com gamma=0,9.</p>
+<h2 id="implementacao-e-experimentacao">Implementação e experimentação</h2>
+<p><strong>I01.</strong> Execute q_learning_manual.py e acrescente teste para ação inválida na borda e para avaliação sem mutação de Q.</p>
+<p><strong>I02.</strong> No laboratório, acompanhe cinco transições e reconstrua alvo e atualização Q manualmente.</p>
+<p><strong>I03.</strong> Compare epsilon=0,05, 0,25 e 0,4 com três sementes, orçamento fixo e avaliação greedy separada; registre média e dispersão.</p>
+<p><strong>I04.</strong> Adapte uma cópia do código manual para SARSA e compare com Q-Learning usando mesma grade e orçamento de transições; documente a política de comportamento.</p>
+<p><strong>I05.</strong> Implemente registro de retorno descontado e não descontado por episódio e compare as curvas sem confundir os objetivos.</p>
+<h2 id="desafios-avancados">Desafios avançados</h2>
+<p><strong>D01.</strong> Implemente iteração de valor para o GridWorld conhecido e compare Q-Learning com a política ótima de referência para gamma=0,95.</p>
+<p><strong>D02.</strong> Introduza probabilidade de 0,2 de desvio para uma ação aleatória no ambiente; compare políticas com orçamento e sementes controlados.</p>
+<p><strong>D03.</strong> Projete experimento de sensibilidade conjunta de alpha, gamma e epsilon, com sementes de avaliação independentes, intervalos de dispersão e discussão de custo amostral.</p>
+<h2 id="autoavaliacao">Autoavaliação</h2>
+<p>Confira conceitos nas notas; nos cálculos, apresente etapas e unidades; nas implementações, inclua testes e resultados reproduzíveis; nos desafios, justifique escolhas e limitações.</p>
+<p><a href="respostas/">Respostas numéricas para conferência</a> · <a href="../../notas/extra-02-reforco/">Nota visual</a> · <a href="../../visualizacoes/extra-02-reforco/">Laboratório</a></p>
+              
+            </div>
+          </div><footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/tiagofga/EC-IA" class="fa fa-code-fork" style="color: #fcfcfc"> tiagofga/EC-IA</a>
+        </span>
+    
+    
+    
+  </span>
+</div>
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../..";</script>
+    <script src="../../js/theme_extra.js"></script>
+    <script src="../../js/theme.js"></script>
+      <script src="../../assets/theme-toggle.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+      <script src="../../assets/mermaid-init.js"></script>
+      <script src="../../assets/downloads.js"></script>
+      <script src="../../assets/vercel-analytics.js"></script>
+      <script src="../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

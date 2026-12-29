@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://ia.tiagofga.com.br/notas/extra-02-reforco/" />
+      <link rel="shortcut icon" href="../../img/favicon.ico" />
+    <title>Nota visual Extra 02 - Aprendizagem por reforço - EC-IA</title>
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../assets/extra.css" rel="stylesheet" />
+        <link href="../../assets/theme.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Nota visual Extra 02 - Aprendizagem por refor\u00e7o";
+        var mkdocs_page_input_path = "notas/extra-02-reforco/README.md";
+        var mkdocs_page_url = "/notas/extra-02-reforco/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../.." class="icon icon-home"> EC-IA
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../..">Início</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../planos/">Plano didático</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../roadmap/">Roadmap</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../aulas/">Aulas</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../">Notas visuais</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../estudos-guiados/">Estudos guiados</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../exercicios/">Exercícios de fixação</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../atividades/">Atividades</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../simulados/">Simulados</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../visualizacoes/">Visualizações</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../pseudocodigos/">Pseudocódigos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../exemplos/">Exemplos Python</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../trabalhos/">Trabalhos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="" href="https://github.com/tiagofga/EC-IA">Repositório no GitHub</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../..">EC-IA</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Nota visual Extra 02 - Aprendizagem por reforço</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/tiagofga/EC-IA/edit/master/docs/notas/extra-02-reforco/README.md">Edit on tiagofga/EC-IA</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="nota-visual-extra-02-aprendizagem-por-reforco">Nota visual Extra 02 - Aprendizagem por reforço</h1>
+<p><strong>Questão central:</strong> como um agente aprende decisões sequenciais a partir das consequências de suas ações?</p>
+<h2 id="objetivos-e-pre-requisitos">Objetivos e pré-requisitos</h2>
+<p>Retomar agentes inteligentes, estados, ações e busca (Aulas 02 a 04). Ao final, formular um MDP, calcular retornos descontados, interpretar Bellman, atualizar uma Q-Table e distinguir treinamento de avaliação.</p>
+<pre><code class="language-mermaid">flowchart LR
+ A[&quot;Agente&quot;] --&gt;|Ação| B[&quot;Ambiente&quot;]
+ B --&gt;|Novo estado e recompensa| A
+ A --&gt; C[&quot;Atualizar estimativa de valor&quot;]
+ C --&gt; D[&quot;Melhorar decisões&quot;]
+ D --&gt; A
+</code></pre>
+<h2 id="mdp-e-retorno">MDP e retorno</h2>
+<p>Um processo de decisão de Markov é descrito por estados S, ações A, probabilidades de transição P, recompensas R e fator de desconto gamma. A propriedade de Markov exige que a distribuição do próximo estado e recompensa dependa do estado atual e ação, não de todo o histórico. Uma representação incompleta pode violar essa hipótese.</p>
+<p>A política pi(a|s) é a probabilidade de escolher a ação a no estado s. O objetivo é maximizar o retorno esperado, não necessariamente a recompensa imediata.</p>
+<pre><code class="language-text">G_t = r_(t+1) + gamma*r_(t+2) + gamma²*r_(t+3) + ...
+</code></pre>
+<p>Com recompensas -1, -1, +10 e gamma=0,9, o retorno é -1-0,9+8,1=6,2. O retorno não descontado é 8. Com gamma=0, apenas a recompensa imediata importa. Em tarefas continuadas, gamma inferior a 1 ajuda a manter retornos limitados sob recompensas limitadas.</p>
+<h2 id="funcoes-de-valor-e-bellman">Funções de valor e Bellman</h2>
+<p>V_pi(s) é o retorno esperado seguindo pi a partir de s. Q_pi(s,a) é o retorno esperado ao executar a e depois seguir pi. A equação de Bellman decompõe o retorno em recompensa imediata e valor futuro:</p>
+<pre><code class="language-text">V_pi(s) = Σ_a pi(a|s) Σ_(s',r) P(s',r|s,a) [r + gamma V_pi(s')]
+Q*(s,a) = Σ_(s',r) P(s',r|s,a) [r + gamma max_b Q*(s',b)]
+</code></pre>
+<p>Em transições terminais, a contribuição futura é zero. Programação dinâmica utiliza o modelo de transições; Q-Learning aprende a partir de amostras, sem precisar conhecer P.</p>
+<h2 id="q-learning-tabular">Q-Learning tabular</h2>
+<pre><code class="language-text">alvo = r + gamma max_b Q(s',b)   # se não terminal
+alvo = r                        # se terminal
+delta = alvo - Q(s,a)
+Q(s,a) = Q(s,a) + alpha*delta
+</code></pre>
+<p>alpha controla o tamanho da atualização. gamma controla o peso do futuro. epsilon controla a exploração na política epsilon-greedy: com probabilidade epsilon escolhe-se uma ação aleatória, caso contrário uma ação de maior Q. A ação aleatória pode coincidir com a greedy.</p>
+<h3 id="exemplo-resolvido">Exemplo resolvido</h3>
+<p>Q(s,a)=2, recompensa=-1, maior Q no próximo estado=5, alpha=0,3 e gamma=0,9. O alvo é -1+4,5=3,5. O erro temporal é 1,5 e o novo Q é 2+0,45=2,45. Se a transição fosse terminal com recompensa 10, o alvo seria 10 e o novo Q seria 4,4. Não se deve somar valor futuro ao terminal.</p>
+<pre><code class="language-mermaid">flowchart TD
+ A[&quot;Inicializar Q&quot;] --&gt; B[&quot;Iniciar episódio&quot;]
+ B --&gt; C[&quot;Escolher ação epsilon-greedy&quot;]
+ C --&gt; D[&quot;Observar recompensa e estado seguinte&quot;]
+ D --&gt; E[&quot;Calcular alvo e atualizar Q&quot;]
+ E --&gt; F{&quot;Terminal ou limite?&quot;}
+ F --&gt;|Não| C
+ F --&gt;|Sim| G{&quot;Mais episódios?&quot;}
+ G --&gt;|Sim| B
+ G --&gt;|Não| H[&quot;Avaliar política sem atualizar Q&quot;]
+</code></pre>
+<p>Q-Learning é off-policy: o alvo usa a melhor ação estimada, ainda que o comportamento explore. SARSA, como extensão comparativa, usa a próxima ação efetivamente escolhida no alvo. A tabela ocupa O(|S||A|) posições; cada atualização com busca do máximo custa O(|A|). Em espaços grandes ou contínuos, a representação tabular torna-se inadequada.</p>
+<h2 id="gridworld-da-pratica">GridWorld da prática</h2>
+<p>O script q_learning.py usa a seguinte grade determinística, com quatro ações cardeais:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Coluna 0</th>
+<th>Coluna 1</th>
+<th>Coluna 2</th>
+<th>Coluna 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Linha 0</td>
+<td>Início</td>
+<td>Livre</td>
+<td>Livre</td>
+<td>Livre</td>
+</tr>
+<tr>
+<td>Linha 1</td>
+<td>Livre</td>
+<td>Bloqueio</td>
+<td>Livre</td>
+<td>Livre</td>
+</tr>
+<tr>
+<td>Linha 2</td>
+<td>Livre</td>
+<td>Bloqueio</td>
+<td>Livre</td>
+<td>Livre</td>
+</tr>
+<tr>
+<td>Linha 3</td>
+<td>Livre</td>
+<td>Livre</td>
+<td>Livre</td>
+<td>Meta</td>
+</tr>
+</tbody>
+</table>
+<p>Ações inválidas mantêm o agente no mesmo estado. Cada transição custa -1, exceto a chegada à meta, que rende +10. Um caminho mínimo tem seis movimentos, cinco recompensas -1 e uma +10; retorno não descontado = 5. Com gamma=0,95, o retorno descontado é aproximadamente 3,21. O código acumula retorno não descontado para os relatórios, embora use gamma nas atualizações.</p>
+<p>A tabela possui 16 linhas e quatro colunas, incluindo posições bloqueadas e terminal que não são estados de decisão visitados durante o treino. Empates greedy são resolvidos aleatoriamente na execução; a seta do mapa textual usa a primeira ação máxima apenas para exibição.</p>
+<h2 id="protocolo-experimental">Protocolo experimental</h2>
+<table>
+<thead>
+<tr>
+<th>Parâmetro</th>
+<th style="text-align: right;">Valor padrão</th>
+<th>Experimento</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>alpha</td>
+<td style="text-align: right;">0,3</td>
+<td>Comparar 0,1 e 0,7</td>
+</tr>
+<tr>
+<td>gamma</td>
+<td style="text-align: right;">0,95</td>
+<td>Comparar 0 e 0,95</td>
+</tr>
+<tr>
+<td>epsilon</td>
+<td style="text-align: right;">0,25</td>
+<td>Comparar 0,05 e 0,4</td>
+</tr>
+<tr>
+<td>Episódios</td>
+<td style="text-align: right;">3000</td>
+<td>Comparar orçamento menor</td>
+</tr>
+<tr>
+<td>Limite de passos</td>
+<td style="text-align: right;">30</td>
+<td>Manter fixo na comparação</td>
+</tr>
+</tbody>
+</table>
+<p>Execute os comandos do README e registre sementes, parâmetros, curva de retorno, taxa de sucesso e retorno médio em avaliação. O script compara a política treinada com uma política aleatória, usando episódios separados sem atualização de Q. Compare várias sementes e reporte dispersão. Não confunda limite de passos com terminal natural: o código interrompe o episódio por orçamento, mas só elimina bootstrap na chegada à meta. A convergência teórica exige hipóteses como visitas suficientes e taxas de aprendizagem apropriadas; alpha constante e treino finito não garantem ótimo geral.</p>
+<h2 id="revisao-e-erros-frequentes">Revisão e erros frequentes</h2>
+<ul>
+<li>[ ] Distingo estado, ação, recompensa, retorno e política.</li>
+<li>[ ] Calculo retorno descontado e atualização Q.</li>
+<li>[ ] Explico o efeito de alpha, gamma e epsilon.</li>
+<li>[ ] Distingo exploração de avaliação greedy.</li>
+<li>[ ] Identifico terminal e truncamento.</li>
+<li>[ ] Comparo a política aprendida com uma referência aleatória.</li>
+</ul>
+<p>Não confunda recompensa com rótulo supervisionado, não atualize Q durante avaliação e não interprete uma única trajetória como prova de convergência.</p>
+<h2 id="referencias">Referências</h2>
+<ul>
+<li>Sutton, R.; Barto, A. Reinforcement Learning: An Introduction. 2. ed., 2018. http://incompleteideas.net/book/the-book-2nd.html</li>
+<li>Watkins, C.; Dayan, P. Q-learning. Machine Learning, 1992. https://doi.org/10.1007/BF00992698</li>
+</ul>
+<p><a href="https://github.com/tiagofga/ec-ia/tree/main/aulas/extra-02-reforco">Slides</a> · <a href="https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-02-reforco">Código Python</a></p>
+<p><a href="../../estudos-guiados/extra-02-reforco/">Estudo guiado</a> · <a href="https://github.com/tiagofga/ec-ia/tree/main/pseudoalgoritmos/extra-02-reforco">Pseudocódigos</a></p>
+<p><a href="../../visualizacoes/extra-02-reforco/">Laboratório interativo</a></p>
+<p><a href="../../exercicios/extra-02-reforco/">Exercícios de fixação</a></p>
+              
+            </div>
+          </div><footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/tiagofga/EC-IA" class="fa fa-code-fork" style="color: #fcfcfc"> tiagofga/EC-IA</a>
+        </span>
+    
+    
+    
+  </span>
+</div>
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../..";</script>
+    <script src="../../js/theme_extra.js"></script>
+    <script src="../../js/theme.js"></script>
+      <script src="../../assets/theme-toggle.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+      <script src="../../assets/mermaid-init.js"></script>
+      <script src="../../assets/downloads.js"></script>
+      <script src="../../assets/vercel-analytics.js"></script>
+      <script src="../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

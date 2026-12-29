@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://ia.tiagofga.com.br/exercicios/extra-01-nao-supervisionado/" />
+      <link rel="shortcut icon" href="../../img/favicon.ico" />
+    <title>Extra 01 - Aprendizagem não supervisionada - EC-IA</title>
+    <link rel="stylesheet" href="../../css/theme.css" />
+    <link rel="stylesheet" href="../../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../../assets/extra.css" rel="stylesheet" />
+        <link href="../../assets/theme.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Extra 01 - Aprendizagem n\u00e3o supervisionada";
+        var mkdocs_page_input_path = "exercicios/extra-01-nao-supervisionado/README.md";
+        var mkdocs_page_url = "/exercicios/extra-01-nao-supervisionado/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href="../.." class="icon icon-home"> EC-IA
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+      <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" title="Type search term here" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../..">Início</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../planos/">Plano didático</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../roadmap/">Roadmap</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../aulas/">Aulas</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../notas/">Notas visuais</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../estudos-guiados/">Estudos guiados</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../">Exercícios de fixação</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../atividades/">Atividades</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../simulados/">Simulados</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../visualizacoes/">Visualizações</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../pseudocodigos/">Pseudocódigos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../exemplos/">Exemplos Python</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../../trabalhos/">Trabalhos</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="" href="https://github.com/tiagofga/EC-IA">Repositório no GitHub</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../..">EC-IA</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Extra 01 - Aprendizagem não supervisionada</li>
+    <li class="wy-breadcrumbs-aside">
+          <a href="https://github.com/tiagofga/EC-IA/edit/master/docs/exercicios/extra-01-nao-supervisionado/README.md">Edit on tiagofga/EC-IA</a>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="extra-01-aprendizagem-nao-supervisionada">Extra 01 - Aprendizagem não supervisionada</h1>
+<p>Resolva sem consulta inicialmente. Justifique respostas, mostre cálculos e registre parâmetros e resultados dos experimentos. Não há pontuação associada.</p>
+<h2 id="conceituais">Conceituais</h2>
+<p><strong>C01.</strong> Diferencie agrupamento, classificação e redução de dimensionalidade usando um exemplo de sensores industriais.</p>
+<p><strong>C02.</strong> Explique por que os IDs de clusters podem ser permutados sem alterar uma partição.</p>
+<p><strong>C03.</strong> Justifique quando padronizar atributos de unidades diferentes e quando preservar a escala física.</p>
+<p><strong>C04.</strong> Explique por que a média é adequada à função objetivo quadrática do K-Means.</p>
+<p><strong>C05.</strong> Diferencie convergência de ótimo global e explique o papel de n_init.</p>
+<p><strong>C06.</strong> Compare inicialização aleatória e K-Means++ sem pressupor garantia de ótimo.</p>
+<p><strong>C07.</strong> Explique a dependência da ordem no BSAS e o efeito do limite de grupos.</p>
+<p><strong>C08.</strong> Compare single, complete e average linkage em dados com pontos intermediários.</p>
+<p><strong>C09.</strong> Diferencie núcleo, borda e ruído no DBSCAN, incluindo a contagem do próprio ponto.</p>
+<p><strong>C10.</strong> Compare inércia, silhouette e avaliação externa; explique por que PCA não valida clusters.</p>
+<h2 id="calculos-e-rastreamento">Cálculos e rastreamento</h2>
+<p><strong>R01.</strong> Para A=(0,0), B=(3,4), C=(6,0), calcule as três distâncias euclidianas e Manhattan. Multiplique Y por 2 e compare os vizinhos de A.</p>
+<p><strong>R02.</strong> Execute Lloyd para pontos 1,3,9,11, com centros 1 e 9. Registre atribuições, médias e inércia antes e depois da atualização.</p>
+<p><strong>R03.</strong> Para pontos 0,1,3, com primeiro centro 0, calcule as probabilidades de escolha do segundo centro pelo K-Means++.</p>
+<p><strong>R04.</strong> Para grupos {0,2} e {6,8}, calcule silhouette de 2 e inércia total com centros nas médias.</p>
+<p><strong>R05.</strong> Execute DBSCAN em 0,1,4,5,10 com eps=1 e min_samples=2; depois repita com min_samples=3. Identifique núcleos, bordas e ruído.</p>
+<h2 id="implementacao-e-experimentacao">Implementação e experimentação</h2>
+<p><strong>I01.</strong> Execute kmeans_manual.py e adicione um teste de empate entre centros; documente a regra usada.</p>
+<p><strong>I02.</strong> Implemente K-Means++ no código manual em uma cópia; teste repetibilidade e compare a inércia final com inicialização aleatória em cinco sementes.</p>
+<p><strong>I03.</strong> No laboratório, mantenha seed e k fixos e compare escala Y=1 e Y=5. Registre partições e silhouette; não compare diretamente inércias entre espaços.</p>
+<p><strong>I04.</strong> Execute kmeans.py com k=2,3,4 e sementes 0,1,42; use diretórios distintos e reporte média e dispersão de silhouette.</p>
+<p><strong>I05.</strong> Implemente silhouette individual sem biblioteca de ML e compare com scikit-learn em dados pequenos, incluindo grupo unitário.</p>
+<h2 id="desafios-avancados">Desafios avançados</h2>
+<p><strong>D01.</strong> Construa um conjunto não convexo em que DBSCAN seja mais adequado que K-Means. Compare partições e explique limitações da silhouette.</p>
+<p><strong>D02.</strong> Investigue estabilidade por ARI entre partições de cinco sementes, sem usar rótulos clínicos no ajuste. Discuta estabilidade versus validade científica.</p>
+<p><strong>D03.</strong> Proponha protocolo de agrupamento para novos dados de sensores com separação treino/teste, tratamento de outliers e transformações ajustadas somente no treino.</p>
+<h2 id="autoavaliacao">Autoavaliação</h2>
+<p>Confira conceitos nas notas; nos cálculos, apresente etapas e unidades; nas implementações, inclua testes e resultados reproduzíveis; nos desafios, justifique escolhas e limitações.</p>
+<p><a href="respostas/">Respostas numéricas para conferência</a> · <a href="../../notas/extra-01-nao-supervisionado/">Nota visual</a> · <a href="../../visualizacoes/extra-01-nao-supervisionado/">Laboratório</a></p>
+              
+            </div>
+          </div><footer>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/tiagofga/EC-IA" class="fa fa-code-fork" style="color: #fcfcfc"> tiagofga/EC-IA</a>
+        </span>
+    
+    
+    
+  </span>
+</div>
+    <script src="../../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "../..";</script>
+    <script src="../../js/theme_extra.js"></script>
+    <script src="../../js/theme.js"></script>
+      <script src="../../assets/theme-toggle.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+      <script src="../../assets/mermaid-init.js"></script>
+      <script src="../../assets/downloads.js"></script>
+      <script src="../../assets/vercel-analytics.js"></script>
+      <script src="../../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
