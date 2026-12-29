@@ -37,3 +37,5 @@ Tabela experimental, rastreamento manual, gráfico de agrupamento e discussão d
 - [ ] Registro sementes e parâmetros.
 
 [Nota visual](../../notas/extra-01-nao-supervisionado/README.md) · [Exemplos Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-01-nao-supervisionado)
+
+[Laboratório interativo](../../visualizacoes/extra-01-nao-supervisionado/README.md)
