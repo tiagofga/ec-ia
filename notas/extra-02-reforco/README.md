@@ -112,3 +112,5 @@ Não confunda recompensa com rótulo supervisionado, não atualize Q durante ava
 - Watkins, C.; Dayan, P. Q-learning. Machine Learning, 1992. https://doi.org/10.1007/BF00992698
 
 [Slides](https://github.com/tiagofga/ec-ia/tree/main/aulas/extra-02-reforco) · [Código Python](https://github.com/tiagofga/ec-ia/tree/main/exemplos/extra-02-reforco)
+
+[Estudo guiado](../../estudos-guiados/extra-02-reforco/README.md) · [Pseudocódigos](https://github.com/tiagofga/ec-ia/tree/main/pseudoalgoritmos/extra-02-reforco)
